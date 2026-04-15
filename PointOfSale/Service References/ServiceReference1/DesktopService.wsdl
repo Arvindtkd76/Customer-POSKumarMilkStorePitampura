@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="DesktopService" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://serviceposmanagement.onlinecuststats.com/DesktopService.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://serviceposmanagement.onlinecuststats.com/DesktopService.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IDesktopService_ClientPing_InputMessage">
+    <wsdl:part name="parameters" element="tns:ClientPing" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_ClientPing_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ClientPingResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_RegisterClient_InputMessage">
+    <wsdl:part name="parameters" element="tns:RegisterClient" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_RegisterClient_OutputMessage">
+    <wsdl:part name="parameters" element="tns:RegisterClientResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_AddRequest_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddRequest" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_AddRequest_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddRequestResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_AddVirtual_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddVirtual" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_AddVirtual_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddVirtualResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_RegisterVirtual_InputMessage">
+    <wsdl:part name="parameters" element="tns:RegisterVirtual" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_RegisterVirtual_OutputMessage">
+    <wsdl:part name="parameters" element="tns:RegisterVirtualResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_VirtualPing_InputMessage">
+    <wsdl:part name="parameters" element="tns:VirtualPing" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_VirtualPing_OutputMessage">
+    <wsdl:part name="parameters" element="tns:VirtualPingResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_CheckClientValidity_InputMessage">
+    <wsdl:part name="parameters" element="tns:CheckClientValidity" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_CheckClientValidity_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CheckClientValidityResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_AuthenticateDesktopUser_InputMessage">
+    <wsdl:part name="parameters" element="tns:AuthenticateDesktopUser" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_AuthenticateDesktopUser_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AuthenticateDesktopUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_AuthenticateBetFairUser_InputMessage">
+    <wsdl:part name="parameters" element="tns:AuthenticateBetFairUser" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_AuthenticateBetFairUser_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AuthenticateBetFairUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_AuthenticateBackupUser_InputMessage">
+    <wsdl:part name="parameters" element="tns:AuthenticateBackupUser" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_AuthenticateBackupUser_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AuthenticateBackupUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_AuthenticateOnlineTransactionUser_InputMessage">
+    <wsdl:part name="parameters" element="tns:AuthenticateOnlineTransactionUser" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_AuthenticateOnlineTransactionUser_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AuthenticateOnlineTransactionUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_SilentBackupUser_InputMessage">
+    <wsdl:part name="parameters" element="tns:SilentBackupUser" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_SilentBackupUser_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SilentBackupUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_SilentTransactionUser_InputMessage">
+    <wsdl:part name="parameters" element="tns:SilentTransactionUser" />
+  </wsdl:message>
+  <wsdl:message name="IDesktopService_SilentTransactionUser_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SilentTransactionUserResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IDesktopService">
+    <wsdl:operation name="ClientPing">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDesktopService/ClientPing" message="tns:IDesktopService_ClientPing_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDesktopService/ClientPingResponse" message="tns:IDesktopService_ClientPing_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RegisterClient">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDesktopService/RegisterClient" message="tns:IDesktopService_RegisterClient_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDesktopService/RegisterClientResponse" message="tns:IDesktopService_RegisterClient_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddRequest">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDesktopService/AddRequest" message="tns:IDesktopService_AddRequest_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDesktopService/AddRequestResponse" message="tns:IDesktopService_AddRequest_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddVirtual">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDesktopService/AddVirtual" message="tns:IDesktopService_AddVirtual_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDesktopService/AddVirtualResponse" message="tns:IDesktopService_AddVirtual_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="RegisterVirtual">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDesktopService/RegisterVirtual" message="tns:IDesktopService_RegisterVirtual_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDesktopService/RegisterVirtualResponse" message="tns:IDesktopService_RegisterVirtual_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="VirtualPing">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDesktopService/VirtualPing" message="tns:IDesktopService_VirtualPing_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDesktopService/VirtualPingResponse" message="tns:IDesktopService_VirtualPing_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CheckClientValidity">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDesktopService/CheckClientValidity" message="tns:IDesktopService_CheckClientValidity_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDesktopService/CheckClientValidityResponse" message="tns:IDesktopService_CheckClientValidity_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AuthenticateDesktopUser">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDesktopService/AuthenticateDesktopUser" message="tns:IDesktopService_AuthenticateDesktopUser_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDesktopService/AuthenticateDesktopUserResponse" message="tns:IDesktopService_AuthenticateDesktopUser_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AuthenticateBetFairUser">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDesktopService/AuthenticateBetFairUser" message="tns:IDesktopService_AuthenticateBetFairUser_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDesktopService/AuthenticateBetFairUserResponse" message="tns:IDesktopService_AuthenticateBetFairUser_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AuthenticateBackupUser">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDesktopService/AuthenticateBackupUser" message="tns:IDesktopService_AuthenticateBackupUser_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDesktopService/AuthenticateBackupUserResponse" message="tns:IDesktopService_AuthenticateBackupUser_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AuthenticateOnlineTransactionUser">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDesktopService/AuthenticateOnlineTransactionUser" message="tns:IDesktopService_AuthenticateOnlineTransactionUser_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDesktopService/AuthenticateOnlineTransactionUserResponse" message="tns:IDesktopService_AuthenticateOnlineTransactionUser_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SilentBackupUser">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDesktopService/SilentBackupUser" message="tns:IDesktopService_SilentBackupUser_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDesktopService/SilentBackupUserResponse" message="tns:IDesktopService_SilentBackupUser_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SilentTransactionUser">
+      <wsdl:input wsaw:Action="http://tempuri.org/IDesktopService/SilentTransactionUser" message="tns:IDesktopService_SilentTransactionUser_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IDesktopService/SilentTransactionUserResponse" message="tns:IDesktopService_SilentTransactionUser_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IDesktopService" type="tns:IDesktopService">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ClientPing">
+      <soap:operation soapAction="http://tempuri.org/IDesktopService/ClientPing" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegisterClient">
+      <soap:operation soapAction="http://tempuri.org/IDesktopService/RegisterClient" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddRequest">
+      <soap:operation soapAction="http://tempuri.org/IDesktopService/AddRequest" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddVirtual">
+      <soap:operation soapAction="http://tempuri.org/IDesktopService/AddVirtual" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegisterVirtual">
+      <soap:operation soapAction="http://tempuri.org/IDesktopService/RegisterVirtual" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VirtualPing">
+      <soap:operation soapAction="http://tempuri.org/IDesktopService/VirtualPing" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckClientValidity">
+      <soap:operation soapAction="http://tempuri.org/IDesktopService/CheckClientValidity" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AuthenticateDesktopUser">
+      <soap:operation soapAction="http://tempuri.org/IDesktopService/AuthenticateDesktopUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AuthenticateBetFairUser">
+      <soap:operation soapAction="http://tempuri.org/IDesktopService/AuthenticateBetFairUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AuthenticateBackupUser">
+      <soap:operation soapAction="http://tempuri.org/IDesktopService/AuthenticateBackupUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AuthenticateOnlineTransactionUser">
+      <soap:operation soapAction="http://tempuri.org/IDesktopService/AuthenticateOnlineTransactionUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SilentBackupUser">
+      <soap:operation soapAction="http://tempuri.org/IDesktopService/SilentBackupUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SilentTransactionUser">
+      <soap:operation soapAction="http://tempuri.org/IDesktopService/SilentTransactionUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="DesktopService">
+    <wsdl:port name="BasicHttpBinding_IDesktopService" binding="tns:BasicHttpBinding_IDesktopService">
+      <soap:address location="http://serviceposmanagement.onlinecuststats.com/DesktopService.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

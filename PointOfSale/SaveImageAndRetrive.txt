@@ -1,0 +1,46 @@
+﻿FileName  varchar(50)
+Data Image
+
+
+FullName nvarchar(100)
+Birthday varchar(10)
+Gender bit
+Email varchar(100)
+Address nvarchar(250)
+ImageUrl varchar(250)
+
+
+//Initial
+EntityState=Unchanged
+
+//Add
+EntityState = Added;
+BindingSource.Add(new Student()); 
+StudentBindingSource.MoveLast();
+
+//Save
+
+bindingSource.EndEdit();
+
+now check whether EntityState is Added or Changed
+
+metroGrid.Refresh();
+EntityState= Unchanged; 
+
+
+//Edit
+EntityState= Changed; 
+
+
+//Delete
+EntityState= Deleted;
+
+Delete();
+EntityState= Unchanged;
+ 
+
+ //cancel
+ bindingSource.ResetBinding(false)
+  
+  //Grid Click
+  only image for picture box , remaining control will b bounded

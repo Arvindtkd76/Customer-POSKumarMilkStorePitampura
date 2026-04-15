@@ -1,0 +1,283 @@
+E:\SmartCardReader05112019\PointOfSale\bin\Debug\PointOfSale.exe.config
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.exe
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.pdb
+E:\SmartCardReader05112019\PointOfSale\bin\Debug\PointOfSale.exe
+E:\SmartCardReader05112019\PointOfSale\bin\Debug\PointOfSale.pdb
+E:\SmartCardReader05112019\PointOfSale\bin\Debug\EntityFramework.dll
+E:\SmartCardReader05112019\PointOfSale\bin\Debug\EntityFramework.SqlServer.dll
+E:\SmartCardReader05112019\PointOfSale\bin\Debug\MaterialSkin.dll
+E:\SmartCardReader05112019\PointOfSale\bin\Debug\MetroFramework.Design.dll
+E:\SmartCardReader05112019\PointOfSale\bin\Debug\MetroFramework.dll
+E:\SmartCardReader05112019\PointOfSale\bin\Debug\MetroFramework.Fonts.dll
+E:\SmartCardReader05112019\PointOfSale\bin\Debug\EntityFramework.xml
+E:\SmartCardReader05112019\PointOfSale\bin\Debug\EntityFramework.SqlServer.xml
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.AddBalanceDialog.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.AddCategoryDialog.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.AddCounterDialog.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.AddUnitDialog.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.AddSubCategoryDialog.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.DummyDesign.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.GoodsIssue.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.AddColumnnISSEllerInVendor.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.AddUnitValue.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.addcaretValue.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.DropColumnUnitsUnitValue.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.DropUnitValueInUnit.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.DropUnitValueColumnInUnit.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.AddColumnIsCreditInSmartCardTransaction.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.SellerProductTable1.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.sellerproductTable2.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.BrandTable1.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.ProductTableAddColourColumn.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.productTableordervalue.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.FormReport.OpeningClosingSummery.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.FormReport.DebitReportNew.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptDueSummery.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.FormReport.DuePaySummary.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptCustomerReport.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptIssueSummarySellerBy.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.FormReport.IssueSummarySellerWise.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptReceiptReport.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptReceiptSummaryVendorBy.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.FormReport.ReceiptSummaryVendorWise.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptIssueSummaryGroupBy.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptReceiptSummaryGroupBy.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.FormReport.IssueReceiptSummary.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.SellerProductBind.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.SmartCardReplace.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.ucGoodsIssue.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.GoodsReceiptNew.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.InvoiceDialogNew.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.updateGoodReceipt.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.AddSmartCardTransaction.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.unknown.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.AddSmartCardTransactionInCustomer.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.AddCustomerIDToSmartCardTransaction.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.AddVoidColumnInSmartCardTransaction.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.AddDateTimeColumnInTable.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.dropDateTimeColumnInGoodReceipt.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.RemoveRequiredFieldOnNameInVendor.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.nullableDateTimeInProductVendor.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.NullabeCategoryIDInProduct.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.SetNullInForeignKeyProductTable.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.NewTransaction.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptSaleSummeryNew.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptDetailSummeryCustomerWiseNew.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptDetailSummeryNew.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptInvoiceNew.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.FormReport.SaleSummaryNew.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.FormReport.DetailReportNewCustomerWise.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.FormReport.DetailReportNew.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.ucGoodsReceipt.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.ucGoodsReceiptList.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.InitialCreate.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.tokenNumber.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.tokenNumberTransactionMaster.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.EmailSendInformation.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.newSendMailInfo.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.changeQuantityToDecimal.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.UpdateColumn.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.UpdateColumnChanges.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.CustomerUpdate.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.updateSerailNumber.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.updateSerailNumberMaxLength.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.CustomerOB.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.AddVendorTable.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.purchaseRateInProduct.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.GoodReceipt.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Migrations.GoodReceiptModification.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.FormReport.DetailReport.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptDetailSummery.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.FormReport.SaleSummary.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptKOT.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptSaleSummery.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.SendRequestForm.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.SmartCardReader.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.ucGoodsReceiptOLD.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.ucSubCategory.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.CustomerDialog.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.DesingTouch.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.frmSplashScreen.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.InvoiceDialog.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.MainForm.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.MainNew.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.MetroStyle.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.newly.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.NewLogin.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.PasswordDialog.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.POSMain.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.PrintDialog.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.PromotionalMessage.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Properties.Resources.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.frmLogin.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageInvoiceFinal.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptIndividualPayment.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.FormReport.DAYILYSALE.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.Report.IndividualPayment.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageDailySale.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageInvoice.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageInvoiceNew.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageMainCounterKOT.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageSnackCounterKOT.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageSweetCounterKOT.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageTodayCollection.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.Report.TaxInvoice.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\POSApplication.FormReport.TODAYSCOLLECTION.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.rptSinglePageInvoiceNew.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.SaveDataToDatabase.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.testing.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.TransactionalMessageSetting.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.ucCategory.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.ucCustomer.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.ucDashboard.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.ucProduct.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.ucSetting.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.ucUser.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.ucVendor.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.UserTransactionDetail.resources
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\SmartCardReader.csproj.GenerateResource.Cache
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\PointOfSale.exe.licenses
+E:\SmartCardReader05112019\PointOfSale\obj\Debug\SmartCardReader.csprojResolveAssemblyReference.cache
+E:\SmartCardReader05112019 - Copy\PointOfSale\bin\Debug\PointOfSale.exe.config
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.exe
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.pdb
+E:\SmartCardReader05112019 - Copy\PointOfSale\bin\Debug\PointOfSale.exe
+E:\SmartCardReader05112019 - Copy\PointOfSale\bin\Debug\PointOfSale.pdb
+E:\SmartCardReader05112019 - Copy\PointOfSale\bin\Debug\EntityFramework.dll
+E:\SmartCardReader05112019 - Copy\PointOfSale\bin\Debug\EntityFramework.SqlServer.dll
+E:\SmartCardReader05112019 - Copy\PointOfSale\bin\Debug\MaterialSkin.dll
+E:\SmartCardReader05112019 - Copy\PointOfSale\bin\Debug\MetroFramework.Design.dll
+E:\SmartCardReader05112019 - Copy\PointOfSale\bin\Debug\MetroFramework.dll
+E:\SmartCardReader05112019 - Copy\PointOfSale\bin\Debug\MetroFramework.Fonts.dll
+E:\SmartCardReader05112019 - Copy\PointOfSale\bin\Debug\EntityFramework.xml
+E:\SmartCardReader05112019 - Copy\PointOfSale\bin\Debug\EntityFramework.SqlServer.xml
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\SmartCardReader.csprojResolveAssemblyReference.cache
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.AddBalanceDialog.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.AddCategoryDialog.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.AddCounterDialog.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.AddUnitDialog.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.AddSubCategoryDialog.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.DummyDesign.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.GoodsIssue.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.AddColumnnISSEllerInVendor.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.AddUnitValue.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.addcaretValue.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.DropColumnUnitsUnitValue.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.DropUnitValueInUnit.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.DropUnitValueColumnInUnit.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.AddColumnIsCreditInSmartCardTransaction.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.SellerProductTable1.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.sellerproductTable2.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.BrandTable1.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.ProductTableAddColourColumn.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.productTableordervalue.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.FormReport.OpeningClosingSummery.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.FormReport.DebitReportNew.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptDueSummery.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.FormReport.DuePaySummary.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptCustomerReport.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptIssueSummarySellerBy.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.FormReport.IssueSummarySellerWise.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptReceiptReport.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptReceiptSummaryVendorBy.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.FormReport.ReceiptSummaryVendorWise.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptIssueSummaryGroupBy.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptReceiptSummaryGroupBy.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.FormReport.IssueReceiptSummary.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.SellerProductBind.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.SmartCardReplace.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.ucGoodsIssue.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.GoodsReceiptNew.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.InvoiceDialogNew.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.updateGoodReceipt.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.AddSmartCardTransaction.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.unknown.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.AddSmartCardTransactionInCustomer.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.AddCustomerIDToSmartCardTransaction.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.AddVoidColumnInSmartCardTransaction.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.AddDateTimeColumnInTable.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.dropDateTimeColumnInGoodReceipt.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.RemoveRequiredFieldOnNameInVendor.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.nullableDateTimeInProductVendor.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.NullabeCategoryIDInProduct.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.SetNullInForeignKeyProductTable.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.NewTransaction.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptSaleSummeryNew.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptDetailSummeryCustomerWiseNew.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptDetailSummeryNew.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptInvoiceNew.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.FormReport.SaleSummaryNew.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.FormReport.DetailReportNewCustomerWise.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.FormReport.DetailReportNew.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.ucGoodsReceipt.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.ucGoodsReceiptList.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.InitialCreate.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.tokenNumber.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.tokenNumberTransactionMaster.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.EmailSendInformation.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.newSendMailInfo.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.changeQuantityToDecimal.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.UpdateColumn.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.UpdateColumnChanges.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.CustomerUpdate.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.updateSerailNumber.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.updateSerailNumberMaxLength.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.CustomerOB.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.AddVendorTable.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.purchaseRateInProduct.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.GoodReceipt.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Migrations.GoodReceiptModification.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.FormReport.DetailReport.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptDetailSummery.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.FormReport.SaleSummary.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptKOT.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptSaleSummery.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.SendRequestForm.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.SmartCardReader.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.ucGoodsReceiptOLD.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.ucSubCategory.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.CustomerDialog.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.DesingTouch.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.frmSplashScreen.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.InvoiceDialog.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.MainForm.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.MainNew.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.MetroStyle.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.newly.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.NewLogin.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.PasswordDialog.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.POSMain.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.PrintDialog.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.PromotionalMessage.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Properties.Resources.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.frmLogin.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageInvoiceFinal.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptIndividualPayment.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.FormReport.DAYILYSALE.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.Report.IndividualPayment.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageDailySale.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageInvoice.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageInvoiceNew.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageMainCounterKOT.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageSnackCounterKOT.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageSweetCounterKOT.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageTodayCollection.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.Report.TaxInvoice.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\POSApplication.FormReport.TODAYSCOLLECTION.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.rptSinglePageInvoiceNew.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.SaveDataToDatabase.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.testing.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.TransactionalMessageSetting.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.ucCategory.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.ucCustomer.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.ucDashboard.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.ucProduct.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.ucSetting.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.ucUser.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.ucVendor.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.UserTransactionDetail.resources
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\SmartCardReader.csproj.GenerateResource.Cache
+E:\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.exe.licenses
+D:\New folderDDrive\SmartCardReader05112019 - Copy\PointOfSale\bin\Debug\PointOfSale.exe.config
+D:\New folderDDrive\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.exe
+D:\New folderDDrive\SmartCardReader05112019 - Copy\PointOfSale\obj\Debug\PointOfSale.pdb

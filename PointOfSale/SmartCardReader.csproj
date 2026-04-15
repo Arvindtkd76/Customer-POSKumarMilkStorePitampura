@@ -1,0 +1,1362 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{ABA78F87-F7C6-4BA5-907D-0FCD612DC7AD}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>PointOfSale</RootNamespace>
+    <AssemblyName>PointOfSale</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>icon0.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevComponents.DotNetBar.Layout, Version=12.1.0.0, Culture=neutral, PublicKeyToken=c39c3242a43eee2b, processorArchitecture=MSIL" />
+    <Reference Include="DevComponents.DotNetBar2, Version=12.1.0.0, Culture=neutral, PublicKeyToken=c39c3242a43eee2b, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Charts.v11.2.Core, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v11.2, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.PivotGrid.v11.2.Core, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v11.2.Core, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v11.2.Core, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v11.2, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v11.2, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v11.2, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v11.2, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPivotGrid.v11.2, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v11.2, Version=11.2.10.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="EntityFramework">
+      <HintPath>..\packages\EntityFramework.6.1.3\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer">
+      <HintPath>..\packages\EntityFramework.6.1.3\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="MaterialSkin">
+      <HintPath>..\packages\MaterialSkin.0.2.1\lib\MaterialSkin.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework">
+      <HintPath>..\packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework.Design">
+      <HintPath>..\packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework.Fonts">
+      <HintPath>..\packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.Fonts.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ACR120U.cs" />
+    <Compile Include="AddBalanceDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddBalanceDialog.designer.cs">
+      <DependentUpon>AddBalanceDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddCategoryDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddCategoryDialog.Designer.cs">
+      <DependentUpon>AddCategoryDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddCounterDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddCounterDialog.Designer.cs">
+      <DependentUpon>AddCounterDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddUnitDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddUnitDialog.Designer.cs">
+      <DependentUpon>AddUnitDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddSubCategoryDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddSubCategoryDialog.Designer.cs">
+      <DependentUpon>AddSubCategoryDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DummyDesign.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DummyDesign.Designer.cs">
+      <DependentUpon>DummyDesign.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GoodsIssue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GoodsIssue.Designer.cs">
+      <DependentUpon>GoodsIssue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201806091034125_AddColumnnISSEllerInVendor.cs" />
+    <Compile Include="Migrations\201806091034125_AddColumnnISSEllerInVendor.Designer.cs">
+      <DependentUpon>201806091034125_AddColumnnISSEllerInVendor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201806091219453_AddUnitValue.cs" />
+    <Compile Include="Migrations\201806091219453_AddUnitValue.Designer.cs">
+      <DependentUpon>201806091219453_AddUnitValue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201806121250582_addcaretValue.cs" />
+    <Compile Include="Migrations\201806121250582_addcaretValue.Designer.cs">
+      <DependentUpon>201806121250582_addcaretValue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201806160536550_DropColumnUnitsUnitValue.cs" />
+    <Compile Include="Migrations\201806160536550_DropColumnUnitsUnitValue.Designer.cs">
+      <DependentUpon>201806160536550_DropColumnUnitsUnitValue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201806160542290_DropUnitValueInUnit.cs" />
+    <Compile Include="Migrations\201806160542290_DropUnitValueInUnit.Designer.cs">
+      <DependentUpon>201806160542290_DropUnitValueInUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201806160546385_DropUnitValueColumnInUnit.cs" />
+    <Compile Include="Migrations\201806160546385_DropUnitValueColumnInUnit.Designer.cs">
+      <DependentUpon>201806160546385_DropUnitValueColumnInUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201806230746139_AddColumnIsCreditInSmartCardTransaction.cs" />
+    <Compile Include="Migrations\201806230746139_AddColumnIsCreditInSmartCardTransaction.Designer.cs">
+      <DependentUpon>201806230746139_AddColumnIsCreditInSmartCardTransaction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201904091015477_SellerProductTable1.cs" />
+    <Compile Include="Migrations\201904091015477_SellerProductTable1.Designer.cs">
+      <DependentUpon>201904091015477_SellerProductTable1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201904091019401_sellerproductTable2.cs" />
+    <Compile Include="Migrations\201904091019401_sellerproductTable2.Designer.cs">
+      <DependentUpon>201904091019401_sellerproductTable2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201904110605390_BrandTable1.cs" />
+    <Compile Include="Migrations\201904110605390_BrandTable1.Designer.cs">
+      <DependentUpon>201904110605390_BrandTable1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201904200607347_ProductTableAddColourColumn.cs" />
+    <Compile Include="Migrations\201904200607347_ProductTableAddColourColumn.Designer.cs">
+      <DependentUpon>201904200607347_ProductTableAddColourColumn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201905080528533_productTableordervalue.cs" />
+    <Compile Include="Migrations\201905080528533_productTableordervalue.Designer.cs">
+      <DependentUpon>201905080528533_productTableordervalue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Brand.cs" />
+    <Compile Include="Models\Inventory.cs" />
+    <Compile Include="Models\IssueReport.cs" />
+    <Compile Include="Models\IssueReportSellerWise.cs" />
+    <Compile Include="Models\ReceiptReport.cs" />
+    <Compile Include="Models\ReceiptReportVendorWise.cs" />
+    <Compile Include="Models\SellerProduct.cs" />
+    <Compile Include="Models\Vendor.cs" />
+    <Compile Include="PrintCust.cs" />
+    <Compile Include="PrintData.cs" />
+    <Compile Include="Report\OpeningClosingSummery.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\OpeningClosingSummery.designer.cs">
+      <DependentUpon>OpeningClosingSummery.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DebitReportNew.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\DebitReportNew.designer.cs">
+      <DependentUpon>DebitReportNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptDueSummery.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptDueSummery.designer.cs">
+      <DependentUpon>rptDueSummery.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DuePay.cs" />
+    <Compile Include="Report\DuePaySummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\DuePaySummary.designer.cs">
+      <DependentUpon>DuePaySummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptCustomerReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptCustomerReport.designer.cs">
+      <DependentUpon>rptCustomerReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptIssueSummarySellerBy.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptIssueSummarySellerBy.designer.cs">
+      <DependentUpon>rptIssueSummarySellerBy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\IssueSummarySellerWise.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\IssueSummarySellerWise.designer.cs">
+      <DependentUpon>IssueSummarySellerWise.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptReceiptReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptReceiptReport.designer.cs">
+      <DependentUpon>rptReceiptReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptReceiptSummaryVendorBy.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptReceiptSummaryVendorBy.designer.cs">
+      <DependentUpon>rptReceiptSummaryVendorBy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ReceiptSummaryVendorWise.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\ReceiptSummaryVendorWise.designer.cs">
+      <DependentUpon>ReceiptSummaryVendorWise.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptIssueSummaryGroupBy.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptIssueSummaryGroupBy.designer.cs">
+      <DependentUpon>rptIssueSummaryGroupBy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptReceiptSummaryGroupBy.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptReceiptSummaryGroupBy.designer.cs">
+      <DependentUpon>rptReceiptSummaryGroupBy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\IssueReceiptSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\IssueReceiptSummary.designer.cs">
+      <DependentUpon>IssueReceiptSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SellerProductBind.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SellerProductBind.designer.cs">
+      <DependentUpon>SellerProductBind.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SmartCardReplace.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SmartCardReplace.Designer.cs">
+      <DependentUpon>SmartCardReplace.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucGoodsIssue.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucGoodsIssue.Designer.cs">
+      <DependentUpon>ucGoodsIssue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GoodsReceiptNew.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GoodsReceiptNew.Designer.cs">
+      <DependentUpon>GoodsReceiptNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InvoiceDialogNew.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InvoiceDialogNew.Designer.cs">
+      <DependentUpon>InvoiceDialogNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Extension\NumericBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Extension\VBetTextBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Migrations\201805070722432_updateGoodReceipt.cs" />
+    <Compile Include="Migrations\201805070722432_updateGoodReceipt.Designer.cs">
+      <DependentUpon>201805070722432_updateGoodReceipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201805250604395_AddSmartCardTransaction.cs" />
+    <Compile Include="Migrations\201805250604395_AddSmartCardTransaction.Designer.cs">
+      <DependentUpon>201805250604395_AddSmartCardTransaction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201805260641179_unknown.cs" />
+    <Compile Include="Migrations\201805260641179_unknown.Designer.cs">
+      <DependentUpon>201805260641179_unknown.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201805260657387_AddSmartCardTransactionInCustomer.cs" />
+    <Compile Include="Migrations\201805260657387_AddSmartCardTransactionInCustomer.Designer.cs">
+      <DependentUpon>201805260657387_AddSmartCardTransactionInCustomer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201805260706513_AddCustomerIDToSmartCardTransaction.cs" />
+    <Compile Include="Migrations\201805260706513_AddCustomerIDToSmartCardTransaction.Designer.cs">
+      <DependentUpon>201805260706513_AddCustomerIDToSmartCardTransaction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201805260815516_AddVoidColumnInSmartCardTransaction.cs" />
+    <Compile Include="Migrations\201805260815516_AddVoidColumnInSmartCardTransaction.Designer.cs">
+      <DependentUpon>201805260815516_AddVoidColumnInSmartCardTransaction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201805260835102_AddDateTimeColumnInTable.cs" />
+    <Compile Include="Migrations\201805260835102_AddDateTimeColumnInTable.Designer.cs">
+      <DependentUpon>201805260835102_AddDateTimeColumnInTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201806050655058_dropDateTimeColumnInGoodReceipt.cs" />
+    <Compile Include="Migrations\201806050655058_dropDateTimeColumnInGoodReceipt.Designer.cs">
+      <DependentUpon>201806050655058_dropDateTimeColumnInGoodReceipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201806051005565_RemoveRequiredFieldOnNameInVendor.cs" />
+    <Compile Include="Migrations\201806051005565_RemoveRequiredFieldOnNameInVendor.Designer.cs">
+      <DependentUpon>201806051005565_RemoveRequiredFieldOnNameInVendor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201806051021555_nullableDateTimeInProductVendor.cs" />
+    <Compile Include="Migrations\201806051021555_nullableDateTimeInProductVendor.Designer.cs">
+      <DependentUpon>201806051021555_nullableDateTimeInProductVendor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201806060754217_NullabeCategoryIDInProduct.cs" />
+    <Compile Include="Migrations\201806060754217_NullabeCategoryIDInProduct.Designer.cs">
+      <DependentUpon>201806060754217_NullabeCategoryIDInProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201806060757455_SetNullInForeignKeyProductTable.cs" />
+    <Compile Include="Migrations\201806060757455_SetNullInForeignKeyProductTable.Designer.cs">
+      <DependentUpon>201806060757455_SetNullInForeignKeyProductTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\DetailSummaryNew.cs" />
+    <Compile Include="Models\DetailSummeryCustomerWiseNew.cs" />
+    <Compile Include="Models\SaleSummeryAllCustomer.cs" />
+    <Compile Include="Models\SmartCardTransaction.cs" />
+    <Compile Include="NewTransaction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NewTransaction.Designer.cs">
+      <DependentUpon>NewTransaction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptSaleSummeryNew.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptSaleSummeryNew.designer.cs">
+      <DependentUpon>rptSaleSummeryNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptDetailSummeryCustomerWiseNew.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptDetailSummeryCustomerWiseNew.designer.cs">
+      <DependentUpon>rptDetailSummeryCustomerWiseNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptDetailSummeryNew.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptDetailSummeryNew.designer.cs">
+      <DependentUpon>rptDetailSummeryNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptInvoiceNew.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptInvoiceNew.designer.cs">
+      <DependentUpon>rptInvoiceNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\SaleSummaryNew.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\SaleSummaryNew.designer.cs">
+      <DependentUpon>SaleSummaryNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DetailReportNewCustomerWise.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\DetailReportNewCustomerWise.designer.cs">
+      <DependentUpon>DetailReportNewCustomerWise.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DetailReportNew.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\DetailReportNew.designer.cs">
+      <DependentUpon>DetailReportNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucGoodsReceipt.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucGoodsReceipt.designer.cs">
+      <DependentUpon>ucGoodsReceipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucGoodsReceiptList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucGoodsReceiptList.Designer.cs">
+      <DependentUpon>ucGoodsReceiptList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Extension\AutoCompleteComboBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Extension\AutoCompleteMetroComboBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Migrations\201710311412487_InitialCreate.cs" />
+    <Compile Include="Migrations\201710311412487_InitialCreate.Designer.cs">
+      <DependentUpon>201710311412487_InitialCreate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201711011304272_tokenNumber.cs" />
+    <Compile Include="Migrations\201711011304272_tokenNumber.Designer.cs">
+      <DependentUpon>201711011304272_tokenNumber.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201711011311390_tokenNumberTransactionMaster.cs" />
+    <Compile Include="Migrations\201711011311390_tokenNumberTransactionMaster.Designer.cs">
+      <DependentUpon>201711011311390_tokenNumberTransactionMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201711060623540_EmailSendInformation.cs" />
+    <Compile Include="Migrations\201711060623540_EmailSendInformation.Designer.cs">
+      <DependentUpon>201711060623540_EmailSendInformation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201711060906344_newSendMailInfo.cs" />
+    <Compile Include="Migrations\201711060906344_newSendMailInfo.Designer.cs">
+      <DependentUpon>201711060906344_newSendMailInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201711171001421_changeQuantityToDecimal.cs" />
+    <Compile Include="Migrations\201711171001421_changeQuantityToDecimal.Designer.cs">
+      <DependentUpon>201711171001421_changeQuantityToDecimal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201711200712048_UpdateColumn.cs" />
+    <Compile Include="Migrations\201711200712048_UpdateColumn.Designer.cs">
+      <DependentUpon>201711200712048_UpdateColumn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201711200725297_UpdateColumnChanges.cs" />
+    <Compile Include="Migrations\201711200725297_UpdateColumnChanges.Designer.cs">
+      <DependentUpon>201711200725297_UpdateColumnChanges.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201804271023058_CustomerUpdate.cs" />
+    <Compile Include="Migrations\201804271023058_CustomerUpdate.Designer.cs">
+      <DependentUpon>201804271023058_CustomerUpdate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201804271043302_updateSerailNumber.cs" />
+    <Compile Include="Migrations\201804271043302_updateSerailNumber.Designer.cs">
+      <DependentUpon>201804271043302_updateSerailNumber.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201804271044188_updateSerailNumberMaxLength.cs" />
+    <Compile Include="Migrations\201804271044188_updateSerailNumberMaxLength.Designer.cs">
+      <DependentUpon>201804271044188_updateSerailNumberMaxLength.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201804280823395_CustomerOB.cs" />
+    <Compile Include="Migrations\201804280823395_CustomerOB.Designer.cs">
+      <DependentUpon>201804280823395_CustomerOB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201804280852555_AddVendorTable.cs" />
+    <Compile Include="Migrations\201804280852555_AddVendorTable.Designer.cs">
+      <DependentUpon>201804280852555_AddVendorTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201805030649494_purchaseRateInProduct.cs" />
+    <Compile Include="Migrations\201805030649494_purchaseRateInProduct.Designer.cs">
+      <DependentUpon>201805030649494_purchaseRateInProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201805031205473_GoodReceipt.cs" />
+    <Compile Include="Migrations\201805031205473_GoodReceipt.Designer.cs">
+      <DependentUpon>201805031205473_GoodReceipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\201805031209516_GoodReceiptModification.cs" />
+    <Compile Include="Migrations\201805031209516_GoodReceiptModification.Designer.cs">
+      <DependentUpon>201805031209516_GoodReceiptModification.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\Configuration.cs" />
+    <Compile Include="Models\GoodReceipt.cs" />
+    <Compile Include="Models\SubCategory.cs" />
+    <Compile Include="Report\Detail Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Detail Report.designer.cs">
+      <DependentUpon>Detail Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptDetailSummery.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptDetailSummery.designer.cs">
+      <DependentUpon>rptDetailSummery.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\SaleSummary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\SaleSummary.designer.cs">
+      <DependentUpon>SaleSummary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptKOT.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptKOT.designer.cs">
+      <DependentUpon>rptKOT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptSaleSummery.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptSaleSummery.designer.cs">
+      <DependentUpon>rptSaleSummery.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\SaleSummaryClass.cs" />
+    <Compile Include="SendRequestForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SendRequestForm.designer.cs">
+      <DependentUpon>SendRequestForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Service References\ServiceReference1\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="SmartCardReader.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SmartCardReader.Designer.cs">
+      <DependentUpon>SmartCardReader.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SystemDetail.cs" />
+    <Compile Include="ucGoodsReceiptOLD.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucGoodsReceiptOLD.Designer.cs">
+      <DependentUpon>ucGoodsReceiptOLD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucSubCategory.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucSubCategory.Designer.cs">
+      <DependentUpon>ucSubCategory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerDialog.Designer.cs">
+      <DependentUpon>CustomerDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataContext\Context.cs" />
+    <Compile Include="DesingTouch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DesingTouch.Designer.cs">
+      <DependentUpon>DesingTouch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EntityState.cs" />
+    <Compile Include="Extension\GlobalData.cs" />
+    <Compile Include="Extension\NormalTextBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Extension\ProductAutoCompleteTextBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="frmSplashScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSplashScreen.Designer.cs">
+      <DependentUpon>frmSplashScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InvoiceDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InvoiceDialog.Designer.cs">
+      <DependentUpon>InvoiceDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainNew.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainNew.Designer.cs">
+      <DependentUpon>MainNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MetroStyle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MetroStyle.Designer.cs">
+      <DependentUpon>MetroStyle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Category.cs" />
+    <Compile Include="Models\Counter.cs" />
+    <Compile Include="Models\Customer.cs" />
+    <Compile Include="Models\MessageApiCredential.cs" />
+    <Compile Include="Models\MyPicture.cs" />
+    <Compile Include="Models\PaymentCollection.cs" />
+    <Compile Include="Models\Product.cs" />
+    <Compile Include="Models\ProductTransaction.cs" />
+    <Compile Include="Models\Setting.cs" />
+    <Compile Include="Models\TaxSetting.cs" />
+    <Compile Include="Models\TransactionMaster.cs" />
+    <Compile Include="Models\Unit.cs" />
+    <Compile Include="Models\User.cs" />
+    <Compile Include="new.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="new.Designer.cs">
+      <DependentUpon>new.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NewLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NewLogin.Designer.cs">
+      <DependentUpon>NewLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PasswordDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PasswordDialog.designer.cs">
+      <DependentUpon>PasswordDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="POSMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="POSMain.Designer.cs">
+      <DependentUpon>POSMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PrintDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PrintDialog.Designer.cs">
+      <DependentUpon>PrintDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="PromotionalMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PromotionalMessage.Designer.cs">
+      <DependentUpon>PromotionalMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptSinglePageInvoiceFinal.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptSinglePageInvoiceFinal.designer.cs">
+      <DependentUpon>rptSinglePageInvoiceFinal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptIndividualPayment.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptIndividualPayment.designer.cs">
+      <DependentUpon>rptIndividualPayment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DAYILYSALE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\DAYILYSALE.designer.cs">
+      <DependentUpon>DAYILYSALE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\IndividualPayment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\IndividualPayment.Designer.cs">
+      <DependentUpon>IndividualPayment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptSinglePageDailySale.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptSinglePageDailySale.designer.cs">
+      <DependentUpon>rptSinglePageDailySale.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptSinglePageInvoice.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptSinglePageInvoice.designer.cs">
+      <DependentUpon>rptSinglePageInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptSinglePageInvoiceNew.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptSinglePageInvoiceNew.designer.cs">
+      <DependentUpon>rptSinglePageInvoiceNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptSinglePageMainCounterKOT.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptSinglePageMainCounterKOT.designer.cs">
+      <DependentUpon>rptSinglePageMainCounterKOT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptSinglePageSnackCounterKOT.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptSinglePageSnackCounterKOT.designer.cs">
+      <DependentUpon>rptSinglePageSnackCounterKOT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptSinglePageSweetCounterKOT.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptSinglePageSweetCounterKOT.designer.cs">
+      <DependentUpon>rptSinglePageSweetCounterKOT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\rptSinglePageTodayCollection.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\rptSinglePageTodayCollection.designer.cs">
+      <DependentUpon>rptSinglePageTodayCollection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\SinglePageHelper.cs" />
+    <Compile Include="Report\TaxInvoice.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\TaxInvoice.Designer.cs">
+      <DependentUpon>TaxInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\TODAYSCOLLECTION.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\TODAYSCOLLECTION.designer.cs">
+      <DependentUpon>TODAYSCOLLECTION.cs</DependentUpon>
+    </Compile>
+    <Compile Include="rptSinglePageInvoiceNew.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="rptSinglePageInvoiceNew.Designer.cs">
+      <DependentUpon>rptSinglePageInvoiceNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SaveDataToDatabase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SaveDataToDatabase.Designer.cs">
+      <DependentUpon>SaveDataToDatabase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="testing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="testing.Designer.cs">
+      <DependentUpon>testing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TransactionalMessageSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TransactionalMessageSetting.Designer.cs">
+      <DependentUpon>TransactionalMessageSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucCategory.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucCategory.Designer.cs">
+      <DependentUpon>ucCategory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucCustomer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucCustomer.Designer.cs">
+      <DependentUpon>ucCustomer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucDashboard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucDashboard.Designer.cs">
+      <DependentUpon>ucDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucProduct.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucProduct.Designer.cs">
+      <DependentUpon>ucProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucSetting.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucSetting.Designer.cs">
+      <DependentUpon>ucSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucUser.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucUser.Designer.cs">
+      <DependentUpon>ucUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucVendor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucVendor.Designer.cs">
+      <DependentUpon>ucVendor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserTransactionDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserTransactionDetail.Designer.cs">
+      <DependentUpon>UserTransactionDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\BSWS\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AddBalanceDialog.resx">
+      <DependentUpon>AddBalanceDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddCategoryDialog.resx">
+      <DependentUpon>AddCategoryDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddCounterDialog.resx">
+      <DependentUpon>AddCounterDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddUnitDialog.resx">
+      <DependentUpon>AddUnitDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddSubCategoryDialog.resx">
+      <DependentUpon>AddSubCategoryDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DummyDesign.resx">
+      <DependentUpon>DummyDesign.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GoodsIssue.resx">
+      <DependentUpon>GoodsIssue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201806091034125_AddColumnnISSEllerInVendor.resx">
+      <DependentUpon>201806091034125_AddColumnnISSEllerInVendor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201806091219453_AddUnitValue.resx">
+      <DependentUpon>201806091219453_AddUnitValue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201806121250582_addcaretValue.resx">
+      <DependentUpon>201806121250582_addcaretValue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201806160536550_DropColumnUnitsUnitValue.resx">
+      <DependentUpon>201806160536550_DropColumnUnitsUnitValue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201806160542290_DropUnitValueInUnit.resx">
+      <DependentUpon>201806160542290_DropUnitValueInUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201806160546385_DropUnitValueColumnInUnit.resx">
+      <DependentUpon>201806160546385_DropUnitValueColumnInUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201806230746139_AddColumnIsCreditInSmartCardTransaction.resx">
+      <DependentUpon>201806230746139_AddColumnIsCreditInSmartCardTransaction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201904091015477_SellerProductTable1.resx">
+      <DependentUpon>201904091015477_SellerProductTable1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201904091019401_sellerproductTable2.resx">
+      <DependentUpon>201904091019401_sellerproductTable2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201904110605390_BrandTable1.resx">
+      <DependentUpon>201904110605390_BrandTable1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201904200607347_ProductTableAddColourColumn.resx">
+      <DependentUpon>201904200607347_ProductTableAddColourColumn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201905080528533_productTableordervalue.resx">
+      <DependentUpon>201905080528533_productTableordervalue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\OpeningClosingSummery.resx">
+      <DependentUpon>OpeningClosingSummery.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\DebitReportNew.resx">
+      <DependentUpon>DebitReportNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptDueSummery.resx">
+      <DependentUpon>rptDueSummery.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\DuePaySummary.resx">
+      <DependentUpon>DuePaySummary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptCustomerReport.resx">
+      <DependentUpon>rptCustomerReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptIssueSummarySellerBy.resx">
+      <DependentUpon>rptIssueSummarySellerBy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\IssueSummarySellerWise.resx">
+      <DependentUpon>IssueSummarySellerWise.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptReceiptReport.resx">
+      <DependentUpon>rptReceiptReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptReceiptSummaryVendorBy.resx">
+      <DependentUpon>rptReceiptSummaryVendorBy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\ReceiptSummaryVendorWise.resx">
+      <DependentUpon>ReceiptSummaryVendorWise.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptIssueSummaryGroupBy.resx">
+      <DependentUpon>rptIssueSummaryGroupBy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptReceiptSummaryGroupBy.resx">
+      <DependentUpon>rptReceiptSummaryGroupBy.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\IssueReceiptSummary.resx">
+      <DependentUpon>IssueReceiptSummary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SellerProductBind.resx">
+      <DependentUpon>SellerProductBind.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SmartCardReplace.resx">
+      <DependentUpon>SmartCardReplace.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucGoodsIssue.resx">
+      <DependentUpon>ucGoodsIssue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GoodsReceiptNew.resx">
+      <DependentUpon>GoodsReceiptNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InvoiceDialogNew.resx">
+      <DependentUpon>InvoiceDialogNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201805070722432_updateGoodReceipt.resx">
+      <DependentUpon>201805070722432_updateGoodReceipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201805250604395_AddSmartCardTransaction.resx">
+      <DependentUpon>201805250604395_AddSmartCardTransaction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201805260641179_unknown.resx">
+      <DependentUpon>201805260641179_unknown.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201805260657387_AddSmartCardTransactionInCustomer.resx">
+      <DependentUpon>201805260657387_AddSmartCardTransactionInCustomer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201805260706513_AddCustomerIDToSmartCardTransaction.resx">
+      <DependentUpon>201805260706513_AddCustomerIDToSmartCardTransaction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201805260815516_AddVoidColumnInSmartCardTransaction.resx">
+      <DependentUpon>201805260815516_AddVoidColumnInSmartCardTransaction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201805260835102_AddDateTimeColumnInTable.resx">
+      <DependentUpon>201805260835102_AddDateTimeColumnInTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201806050655058_dropDateTimeColumnInGoodReceipt.resx">
+      <DependentUpon>201806050655058_dropDateTimeColumnInGoodReceipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201806051005565_RemoveRequiredFieldOnNameInVendor.resx">
+      <DependentUpon>201806051005565_RemoveRequiredFieldOnNameInVendor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201806051021555_nullableDateTimeInProductVendor.resx">
+      <DependentUpon>201806051021555_nullableDateTimeInProductVendor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201806060754217_NullabeCategoryIDInProduct.resx">
+      <DependentUpon>201806060754217_NullabeCategoryIDInProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201806060757455_SetNullInForeignKeyProductTable.resx">
+      <DependentUpon>201806060757455_SetNullInForeignKeyProductTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewTransaction.resx">
+      <DependentUpon>NewTransaction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptSaleSummeryNew.resx">
+      <DependentUpon>rptSaleSummeryNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptDetailSummeryCustomerWiseNew.resx">
+      <DependentUpon>rptDetailSummeryCustomerWiseNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptDetailSummeryNew.resx">
+      <DependentUpon>rptDetailSummeryNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptInvoiceNew.resx">
+      <DependentUpon>rptInvoiceNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\SaleSummaryNew.resx">
+      <DependentUpon>SaleSummaryNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\DetailReportNewCustomerWise.resx">
+      <DependentUpon>DetailReportNewCustomerWise.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\DetailReportNew.resx">
+      <DependentUpon>DetailReportNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucGoodsReceipt.resx">
+      <DependentUpon>ucGoodsReceipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucGoodsReceiptList.resx">
+      <DependentUpon>ucGoodsReceiptList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201710311412487_InitialCreate.resx">
+      <DependentUpon>201710311412487_InitialCreate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201711011304272_tokenNumber.resx">
+      <DependentUpon>201711011304272_tokenNumber.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201711011311390_tokenNumberTransactionMaster.resx">
+      <DependentUpon>201711011311390_tokenNumberTransactionMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201711060623540_EmailSendInformation.resx">
+      <DependentUpon>201711060623540_EmailSendInformation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201711060906344_newSendMailInfo.resx">
+      <DependentUpon>201711060906344_newSendMailInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201711171001421_changeQuantityToDecimal.resx">
+      <DependentUpon>201711171001421_changeQuantityToDecimal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201711200712048_UpdateColumn.resx">
+      <DependentUpon>201711200712048_UpdateColumn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201711200725297_UpdateColumnChanges.resx">
+      <DependentUpon>201711200725297_UpdateColumnChanges.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201804271023058_CustomerUpdate.resx">
+      <DependentUpon>201804271023058_CustomerUpdate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201804271043302_updateSerailNumber.resx">
+      <DependentUpon>201804271043302_updateSerailNumber.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201804271044188_updateSerailNumberMaxLength.resx">
+      <DependentUpon>201804271044188_updateSerailNumberMaxLength.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201804280823395_CustomerOB.resx">
+      <DependentUpon>201804280823395_CustomerOB.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201804280852555_AddVendorTable.resx">
+      <DependentUpon>201804280852555_AddVendorTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201805030649494_purchaseRateInProduct.resx">
+      <DependentUpon>201805030649494_purchaseRateInProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201805031205473_GoodReceipt.resx">
+      <DependentUpon>201805031205473_GoodReceipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\201805031209516_GoodReceiptModification.resx">
+      <DependentUpon>201805031209516_GoodReceiptModification.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Detail Report.resx">
+      <DependentUpon>Detail Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptDetailSummery.resx">
+      <DependentUpon>rptDetailSummery.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\SaleSummary.resx">
+      <DependentUpon>SaleSummary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptKOT.resx">
+      <DependentUpon>rptKOT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptSaleSummery.resx">
+      <DependentUpon>rptSaleSummery.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SendRequestForm.resx">
+      <DependentUpon>SendRequestForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SmartCardReader.resx">
+      <DependentUpon>SmartCardReader.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucGoodsReceiptOLD.resx">
+      <DependentUpon>ucGoodsReceiptOLD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucSubCategory.resx">
+      <DependentUpon>ucSubCategory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerDialog.resx">
+      <DependentUpon>CustomerDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DesingTouch.resx">
+      <DependentUpon>DesingTouch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSplashScreen.resx">
+      <DependentUpon>frmSplashScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InvoiceDialog.resx">
+      <DependentUpon>InvoiceDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainNew.resx">
+      <DependentUpon>MainNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MetroStyle.resx">
+      <DependentUpon>MetroStyle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="new.resx">
+      <DependentUpon>new.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewLogin.resx">
+      <DependentUpon>NewLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PasswordDialog.resx">
+      <DependentUpon>PasswordDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="POSMain.resx">
+      <DependentUpon>POSMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintDialog.resx">
+      <DependentUpon>PrintDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PromotionalMessage.resx">
+      <DependentUpon>PromotionalMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptSinglePageInvoiceFinal.resx">
+      <DependentUpon>rptSinglePageInvoiceFinal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptIndividualPayment.resx">
+      <DependentUpon>rptIndividualPayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\DAYILYSALE.resx">
+      <DependentUpon>DAYILYSALE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\IndividualPayment.resx">
+      <DependentUpon>IndividualPayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptSinglePageDailySale.resx">
+      <DependentUpon>rptSinglePageDailySale.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptSinglePageInvoice.resx">
+      <DependentUpon>rptSinglePageInvoice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptSinglePageInvoiceNew.resx">
+      <DependentUpon>rptSinglePageInvoiceNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptSinglePageMainCounterKOT.resx">
+      <DependentUpon>rptSinglePageMainCounterKOT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptSinglePageSnackCounterKOT.resx">
+      <DependentUpon>rptSinglePageSnackCounterKOT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptSinglePageSweetCounterKOT.resx">
+      <DependentUpon>rptSinglePageSweetCounterKOT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\rptSinglePageTodayCollection.resx">
+      <DependentUpon>rptSinglePageTodayCollection.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\TaxInvoice.resx">
+      <DependentUpon>TaxInvoice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\TODAYSCOLLECTION.resx">
+      <DependentUpon>TODAYSCOLLECTION.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="rptSinglePageInvoiceNew.resx">
+      <DependentUpon>rptSinglePageInvoiceNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SaveDataToDatabase.resx">
+      <DependentUpon>SaveDataToDatabase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="testing.resx">
+      <DependentUpon>testing.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TransactionalMessageSetting.resx">
+      <DependentUpon>TransactionalMessageSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucCategory.resx">
+      <DependentUpon>ucCategory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucCustomer.resx">
+      <DependentUpon>ucCustomer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucDashboard.resx">
+      <DependentUpon>ucDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucProduct.resx">
+      <DependentUpon>ucProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucSetting.resx">
+      <DependentUpon>ucSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucUser.resx">
+      <DependentUpon>ucUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucVendor.resx">
+      <DependentUpon>ucVendor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserTransactionDetail.resx">
+      <DependentUpon>UserTransactionDetail.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\DataSources\PointOfSale.Models.Category.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Models.Counter.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Models.DetailSummary.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Models.DetailSummaryCustomerWiseNew.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Models.DetailSummaryNew.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Models.IssueReceipt.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Models.IssueReport.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Models.IssueReportSellerWise.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Models.PaymentCollection.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Models.Product.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Models.ProductTransaction.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Models.ReceiptReport.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Models.ReceiptReportVendorWise.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Models.SaleSummeryAllCustomer.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Models.SmartCardTransaction.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Report.CounterWise.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Report.DuePay.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Report.IndividualPaymentModel.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Report.PaymentModeWise.datasource" />
+    <None Include="Properties\DataSources\PointOfSale.Report.UserWise.datasource" />
+    <None Include="Properties\DataSources\POSApplication.Report.ItemData.datasource" />
+    <None Include="Properties\DataSources\PrintCust.datasource" />
+    <None Include="Properties\DataSources\PrintData.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="Service References\ServiceReference1\DesktopService.wsdl" />
+    <None Include="Service References\ServiceReference1\DesktopService.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\ServiceReference1\DesktopService1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\BSWS\BSWS.wsdl" />
+    <None Include="Web References\BSWS\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1495542823_Login Manager.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_login.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1495543505_user.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1495543676_user.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1495543505_user1.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1495543789_user.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1495543885_icons_password.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\backnew.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Forms\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\63-512.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\63-256.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cell-12-8-240.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\ServiceReference1\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Service References\ServiceReference1\configuration.svcinfo" />
+    <None Include="Service References\ServiceReference1\configuration91.svcinfo" />
+    <None Include="Service References\ServiceReference1\DesktopService.disco" />
+    <None Include="Web References\BSWS\BSWS.disco" />
+    <None Include="Resources\1496425886_Fountain_pen.png" />
+    <None Include="Resources\printer_icon_print_paper_printed_office_printout-48.png" />
+    <None Include="Resources\1496426674_icons_exit2.png" />
+    <None Include="Resources\24-32.png" />
+    <None Include="Resources\bill-document-rules-paper-32.png" />
+    <None Include="Resources\19-32.png" />
+    <None Include="Resources\Purchase-32.png" />
+    <None Include="Resources\Shopping-19-32.png" />
+    <Content Include="icon0.ico" />
+    <Content Include="SaveImageAndRetrive.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://www.businesssms.co.in/WebService/BSWS.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\BSWS\</RelPath>
+      <UpdateFromURL>http://www.businesssms.co.in/WebService/BSWS.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>PointOfSale_BSWS_BSWS</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Service References\ServiceReference1\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

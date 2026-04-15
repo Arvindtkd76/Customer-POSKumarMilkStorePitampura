@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="938192fa-b927-43cb-bd63-a2f7e909beb2" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://serviceposmanagement.onlinecuststats.com/DesktopService.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="DesktopService.xsd" MetadataType="Schema" ID="aa2d6b98-ff67-4353-8d92-0a4d84ef985d" SourceId="1" SourceUrl="http://serviceposmanagement.onlinecuststats.com/DesktopService.svc?xsd=xsd1" />
+    <MetadataFile FileName="DesktopService.disco" MetadataType="Disco" ID="6c424d39-ce8a-4ed9-ba48-8bcda1cc8e03" SourceId="1" SourceUrl="http://serviceposmanagement.onlinecuststats.com/DesktopService.svc?disco" />
+    <MetadataFile FileName="DesktopService1.xsd" MetadataType="Schema" ID="7239b542-de0d-4b85-9f76-73ace0d6cc83" SourceId="1" SourceUrl="http://serviceposmanagement.onlinecuststats.com/DesktopService.svc?xsd=xsd0" />
+    <MetadataFile FileName="DesktopService.wsdl" MetadataType="Wsdl" ID="6260a831-e759-41a4-8d1c-e70bb6b5d709" SourceId="1" SourceUrl="http://serviceposmanagement.onlinecuststats.com/DesktopService.svc?wsdl" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

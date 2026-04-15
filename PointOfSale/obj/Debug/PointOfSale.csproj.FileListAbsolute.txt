@@ -1,0 +1,154 @@
+D:\POS20052017\PointOfSale\PointOfSale\bin\Debug\PointOfSale.exe.config
+D:\POS20052017\PointOfSale\PointOfSale\bin\Debug\PointOfSale.exe
+D:\POS20052017\PointOfSale\PointOfSale\bin\Debug\PointOfSale.pdb
+D:\POS20052017\PointOfSale\PointOfSale\bin\Debug\EntityFramework.dll
+D:\POS20052017\PointOfSale\PointOfSale\bin\Debug\EntityFramework.SqlServer.dll
+D:\POS20052017\PointOfSale\PointOfSale\bin\Debug\MaterialSkin.dll
+D:\POS20052017\PointOfSale\PointOfSale\bin\Debug\MetroFramework.Design.dll
+D:\POS20052017\PointOfSale\PointOfSale\bin\Debug\MetroFramework.dll
+D:\POS20052017\PointOfSale\PointOfSale\bin\Debug\MetroFramework.Fonts.dll
+D:\POS20052017\PointOfSale\PointOfSale\bin\Debug\EntityFramework.xml
+D:\POS20052017\PointOfSale\PointOfSale\bin\Debug\EntityFramework.SqlServer.xml
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.AddCategoryDialog.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.AddCounterDialog.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.AddUnitDialog.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.CustomerDialog.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.DesingTouch.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.frmSplashScreen.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.InvoiceDialog.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.MainForm.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.MainNew.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.MetroStyle.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.newly.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.NewLogin.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.PasswordDialog.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.POSMain.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.PrintDialog.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.PromotionalMessage.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.Properties.Resources.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.frmLogin.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageInvoiceFinal.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.Report.rptIndividualPayment.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.FormReport.DAYILYSALE.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.Report.IndividualPayment.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageDailySale.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageInvoice.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageInvoiceNew.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageMainCounterKOT.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageSnackCounterKOT.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageSweetCounterKOT.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageTodayCollection.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.Report.TaxInvoice.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.FormReport.TODAYSCOLLECTION.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.rptSinglePageInvoiceNew.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.SaveDataToDatabase.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.testing.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.TransactionalMessageSetting.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.ucCategory.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.ucCustomer.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.ucDashboard.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.ucProduct.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.ucSetting.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.ucUser.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.csproj.GenerateResource.Cache
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.exe.licenses
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.exe
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.pdb
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.ucSubCategory.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.AddSubCategoryDialog.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.csprojResolveAssemblyReference.cache
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.Report.rptKOT.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.Migrations.InitialCreate.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.Migrations.tokenNumber.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.Migrations.tokenNumberTransactionMaster.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.FormReport.SaleSummary.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.Report.rptSaleSummery.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.Report.rptDetailSummery.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\POSApplication.FormReport.DetailReport.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.Migrations.EmailSendInformation.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.Migrations.newSendMailInfo.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.Migrations.changeQuantityToDecimal.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.Migrations.UpdateColumn.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.Migrations.UpdateColumnChanges.resources
+D:\POS20052017\PointOfSale\PointOfSale\obj\Debug\PointOfSale.SendRequestForm.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\bin\Debug\PointOfSale.exe.config
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.exe
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.pdb
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\bin\Debug\PointOfSale.exe
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\bin\Debug\PointOfSale.pdb
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\bin\Debug\EntityFramework.dll
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\bin\Debug\EntityFramework.SqlServer.dll
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\bin\Debug\MaterialSkin.dll
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\bin\Debug\MetroFramework.Design.dll
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\bin\Debug\MetroFramework.dll
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\bin\Debug\MetroFramework.Fonts.dll
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\bin\Debug\EntityFramework.xml
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\bin\Debug\EntityFramework.SqlServer.xml
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.AddCategoryDialog.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.AddCounterDialog.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.AddUnitDialog.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.AddSubCategoryDialog.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Migrations.InitialCreate.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Migrations.tokenNumber.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Migrations.tokenNumberTransactionMaster.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Migrations.EmailSendInformation.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Migrations.newSendMailInfo.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Migrations.changeQuantityToDecimal.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Migrations.UpdateColumn.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Migrations.UpdateColumnChanges.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.FormReport.DetailReport.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.Report.rptDetailSummery.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.FormReport.SaleSummary.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.Report.rptKOT.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.Report.rptSaleSummery.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.SendRequestForm.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.ucSubCategory.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.CustomerDialog.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.DesingTouch.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.frmSplashScreen.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.InvoiceDialog.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.MainForm.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.MainNew.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.MetroStyle.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.newly.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.NewLogin.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.PasswordDialog.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.POSMain.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.PrintDialog.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.PromotionalMessage.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Properties.Resources.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.frmLogin.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageInvoiceFinal.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.Report.rptIndividualPayment.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.FormReport.DAYILYSALE.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Report.IndividualPayment.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageDailySale.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageInvoice.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageInvoiceNew.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageMainCounterKOT.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageSnackCounterKOT.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageSweetCounterKOT.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.Report.rptSinglePageTodayCollection.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.Report.TaxInvoice.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\POSApplication.FormReport.TODAYSCOLLECTION.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.rptSinglePageInvoiceNew.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.SaveDataToDatabase.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.testing.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.TransactionalMessageSetting.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.ucCategory.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.ucCustomer.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.ucDashboard.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.ucProduct.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.ucSetting.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.ucUser.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.csproj.GenerateResource.Cache
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.exe.licenses
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.SmartCardReader.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Migrations.CustomerUpdate.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Migrations.updateSerailNumber.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Migrations.updateSerailNumberMaxLength.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Migrations.CustomerOB.resources
+D:\SmartCardReader\PointOfSale 26042018\PointOfSale\obj\Debug\PointOfSale.Migrations.AddVendorTable.resources
+D:\SmartCardReader\SmartCardReader01052018\PointOfSale\bin\Debug\PointOfSale.exe.config
+D:\SmartCardReader\SmartCardReader01052018\PointOfSale\obj\Debug\PointOfSale.exe
+D:\SmartCardReader\SmartCardReader01052018\PointOfSale\obj\Debug\PointOfSale.pdb

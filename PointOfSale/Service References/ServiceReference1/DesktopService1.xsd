@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="ClientPing">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="p1" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p2" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p3" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p4" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p5" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p6" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ClientPingResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ClientPingResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RegisterClient">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="p1" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p2" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p3" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p4" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p5" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RegisterClientResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="RegisterClientResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddRequest">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="p1" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p2" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p3" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p4" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p5" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p6" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p7" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p8" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p9" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p10" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddRequestResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddRequestResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddVirtual">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="p1" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p4" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p5" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p6" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p7" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p8" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddVirtualResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddVirtualResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RegisterVirtual">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="p1" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p4" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p5" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RegisterVirtualResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="RegisterVirtualResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VirtualPing">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="p1" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p2" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p4" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p5" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="p6" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VirtualPingResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="VirtualPingResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckClientValidity">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="userid" type="xs:long" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckClientValidityResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CheckClientValidityResult" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AuthenticateDesktopUser">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pui" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="mbsn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="hdsn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="appRequest" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Onlineid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Onlinepwd" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AuthenticateDesktopUserResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AuthenticateDesktopUserResult" type="xs:boolean" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AuthenticateBetFairUser">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pui" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="mbsn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="hdsn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="appRequest" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Onlineid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Onlinepwd" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AuthenticateBetFairUserResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AuthenticateBetFairUserResult" type="xs:boolean" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AuthenticateBackupUser">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pui" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="mbsn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="hdsn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="appRequest" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="backupId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="backupPwd" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AuthenticateBackupUserResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AuthenticateBackupUserResult" type="xs:boolean" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AuthenticateOnlineTransactionUser">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pui" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="mbsn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="hdsn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="appRequest" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Onlineid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Onlinepwd" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AuthenticateOnlineTransactionUserResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AuthenticateOnlineTransactionUserResult" type="xs:boolean" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SilentBackupUser">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pui" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="mbsn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="hdsn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="appRequest" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SilentBackupUserResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SilentBackupUserResult" type="xs:boolean" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SilentTransactionUser">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pui" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="mbsn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="hdsn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="appRequest" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SilentTransactionUserResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SilentTransactionUserResult" type="xs:boolean" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
